@@ -8,3 +8,9 @@
 *.log
 tests/.phpunit.result.cache
 /dist/
+
+# Signier-Schluessel/Zertifikate nie committen
+*.key
+*.csr
+*.crt
+*.tar.gz.sig

@@ -20,26 +20,16 @@ Ausbilder. Jeder Betrieb installiert die App eigenständig in seiner eigenen
 Nextcloud-Instanz.]]></description>
 	<version>0.11.10</version>
 	<licence>agpl</licence>
-	<author mail="" homepage="">Berichtsheft-Projekt</author>
+	<author homepage="https://github.com/peterhagelhof7-cmd/ihk-berichtsheft">Berichtsheft-Projekt</author>
 	<namespace>Berichtsheft</namespace>
 	<category>organization</category>
 	<category>office</category>
+	<website>https://github.com/peterhagelhof7-cmd/ihk-berichtsheft</website>
+	<bugs>https://github.com/peterhagelhof7-cmd/ihk-berichtsheft/issues</bugs>
+	<repository type="git">https://github.com/peterhagelhof7-cmd/ihk-berichtsheft.git</repository>
 	<dependencies>
 		<nextcloud min-version="30" max-version="35"/>
 	</dependencies>
-	<navigations>
-		<navigation>
-			<id>berichtsheft</id>
-			<name>Berichtsheft</name>
-			<route>berichtsheft.page.index</route>
-			<icon>app.svg</icon>
-			<type>link</type>
-		</navigation>
-	</navigations>
-	<settings>
-		<personal>OCA\Berichtsheft\Settings\PersonalSettings</personal>
-		<personal-section>OCA\Berichtsheft\Settings\PersonalSection</personal-section>
-	</settings>
 	<background-jobs>
 		<job>OCA\Berichtsheft\BackgroundJob\WeeklyReminderJob</job>
 		<job>OCA\Berichtsheft\BackgroundJob\AusbilderDigestJob</job>
@@ -52,4 +42,17 @@ Nextcloud-Instanz.]]></description>
 		<command>OCA\Berichtsheft\Command\SeedDemo</command>
 		<command>OCA\Berichtsheft\Command\RenumberNachweise</command>
 	</commands>
+	<settings>
+		<personal>OCA\Berichtsheft\Settings\PersonalSettings</personal>
+		<personal-section>OCA\Berichtsheft\Settings\PersonalSection</personal-section>
+	</settings>
+	<navigations>
+		<navigation>
+			<id>berichtsheft</id>
+			<name>Berichtsheft</name>
+			<route>berichtsheft.page.index</route>
+			<icon>app.svg</icon>
+			<type>link</type>
+		</navigation>
+	</navigations>
 </info>
